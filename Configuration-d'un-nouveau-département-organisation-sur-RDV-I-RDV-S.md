@@ -12,7 +12,7 @@ Welcome to the rdv-insertion wiki!
   - [ ] Numéro de téléphone
   - [ ] La lier au `Territory`correspondant
 - [ ] Créer un `WebhookEndpoint` pour l'organisation
-  - [ ] subscriptions: ["rdv", "user", "user_profile", "organisation", "motif"]
+  - [ ] subscriptions: ["rdv", "user", "user_profile", "organisation", "motif", "lieu"]
   - [ ] target_url: "https://www.rdv-insertion.fr/rdv_solidarites_webhooks"
   - [ ] secret: équivaut au `RDV_SOLIDARITES_SECRET` sur scalingo ; variable en fonction de l'environnement concerné
 
@@ -35,13 +35,11 @@ Welcome to the rdv-insertion wiki!
 - [ ] Créer une `Configuration` : une configuration peut servir à plusieurs organisations ; une organisation peut avoir plusieurs configurations
   - [ ] `sheet_name`: Nom de l'onglet Excel à prendre en compte pour l'upload (si aucun onglet avec ce nom est trouvé, c'est le premier onglet du classeur qui est pris en compte)
   - [ ] `column_names`: un hash permettant de mapper les noms des colonnes utilisées par l'organisation et les noms des colonnes du modèle `Applicant`. Ce hash est divisé en deux sous-hash : `required` et `optional`. Si des colonnes placées dans le hash `required` sont absentes de la feuille importée, l'import sera rejeté par RDV-I
-  - [ ] `notify_applicant`: par défault, `false`. Option à activer si les bénéficiaires sont convoqués plutôt qu'invités à prendre rendez-vous eux-mêmes
+  - [ ] `convene_applicant`: par défault, `false`. Option à activer si les bénéficiaires sont convoqués plutôt qu'invités à prendre rendez-vous eux-mêmes
   - [ ] `invitation_formats`: array précisant les formats d'invitations ouverts pour l'organisation.
 
     _Valeur par défaut_ : `["sms", "email", "postal"]`   
-    _Valeurs possibles_ :
-    * `"sms"`
-    * `"email"`, `"postal"`
+  
   - [ ] `motif_category`: une configuration correspond à un contexte d'invitation.
 
     _Valeur par défaut_ : `"rsa_orientation"`  
@@ -59,7 +57,7 @@ Welcome to the rdv-insertion wiki!
 
     _Valeur par défaut_ : 10 
 
-- [ ] Créer un record d'`InvitationParameters` (_si l'organisation utilise les courriers ou veut personnaliser l'émetteur du SMS_) : 
+- [ ] Créer un record de `MessagesConfiguration` (_si l'organisation utilise les courriers ou veut personnaliser l'émetteur du SMS_) : 
   - [ ] `direction_names`: array ; chaque élément de l'array correspond à une ligne dans l'en-tête de l'organisation en haut à gauche du courrier. Par exemple: `["Direction générale des services départementaux", "Direction de l'insertion et du retour à l'emploi", "Service orientation et accompagnement vers l'emploi"]`
   - [ ] `sender_city`: le pdf précisera que le courrier est envoyé depuis cette ville. 
 
