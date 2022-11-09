@@ -1,5 +1,5 @@
 ## Quelle architecture ? (une ou plusieurs organisations)
-- **Plusieurs orgas si**:
+* **Plusieurs orgas si**:
 	- il y a plusieurs numéros de téléphone de contact
 	- les listes par territoire doivent être indépendantes (pour ne pas donner accès à des données non nécessaires)
 	- il y a un fichier des nouveaux entrants par territoire
