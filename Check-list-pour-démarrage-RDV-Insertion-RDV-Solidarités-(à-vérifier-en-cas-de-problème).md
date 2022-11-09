@@ -28,4 +28,3 @@
 - en cas de bug sur le fichier "données de contact":
 	- vérifier que le format du numéro d'allocataire est bien le même que le format du fichier "données de contact" 
 
-## Formaliser une date de démarrage
