@@ -12,7 +12,7 @@ Welcome to the rdv-insertion wiki!
   - [ ] Numéro de téléphone
   - [ ] La lier au `Territory`correspondant
 - [ ] Créer un `WebhookEndpoint` pour l'organisation
-  - [ ] subscriptions: ["rdv", "user", "user_profile", "organisation", "motif", "lieu"]
+  - [ ] subscriptions: ["rdv", "user", "user_profile", "organisation", "motif", "lieu", "agent", "agent_role", "referent_assignation"]
   - [ ] target_url: "https://www.rdv-insertion.fr/rdv_solidarites_webhooks"
   - [ ] secret: équivaut au `RDV_SOLIDARITES_SECRET` sur scalingo ; variable en fonction de l'environnement concerné
 
@@ -50,6 +50,7 @@ Welcome to the rdv-insertion wiki!
     * `"rsa_cer_signature"` (RSA signature CER)
     * `"rsa_insertion_offer"` (RSA offre insertion pro)
     * `"rsa_follow_up"` (RSA suivi)  
+    * `"rsa_atelier_collectif_mandatory"`(RSA atelier collectif obligatoire)
   - [ ] `number_of_days_to_accept_invitation` : durée de validité de l'invitation communiquée au bénéficiaire (apparaît dans les sms/mails/courriers)
 
     _Valeur par défaut_ : 3 
