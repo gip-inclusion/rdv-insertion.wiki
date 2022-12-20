@@ -25,7 +25,8 @@ Welcome to the rdv-insertion wiki!
   - [ ] Nom de la région
   - [ ] Pronom (en minuscule ; par exemple, pour le Puy-de-Dôme, le pronom sera "le")
   - [ ] Si le département ne doit pas apparaître dans les stats dans un premier temps, désactiver l'option `display_in_stats` 
-- [ ] Ajouter le logo et la carte du département.
+- [ ] Ajouter le logo et la carte du département. Les logos et carte du département peuvent être retrouvées sur Wikipédia. Les logos des organisations sont optionnels et nous sont envoyés par l'organisation le cas échéant.
+Ils doivent être placés dans les dossiers `javascript/images/logos` et `javascript/images/maps` respectivement, et leur nom correspond au nom du département (ou de l'orga si c'est le logo d'une orga) en minuscule et les espaces remplacés par des `-` (équivalent de la méthode `parameterize` de `ActiveSupport`).
 
     Le format privilégie est le svg ; ensuite, dans l'ordre, le png puis le jpg  
     _Des logos personnalisés par organisation peuvent également être ajoutés. Dans ce cas-là, ils seront prioritaires sur le logo du département dans les invitations. Le nom du fichier doit correspondre au nom de l'organisation parameterizé pour que le fichier soit détecté._
