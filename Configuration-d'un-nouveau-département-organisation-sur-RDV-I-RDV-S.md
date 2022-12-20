@@ -7,7 +7,7 @@ Welcome to the rdv-insertion wiki!
 - [ ] Créer ou vérifier l'existence d'un `Territory` sur RDVS - équivalent d'un département
   - [ ] Nom
   - [ ] Numéro
-  - Vérifier que `enable_motif_categories_field` est à `true`
+  - [ ] Vérifier que `enable_motif_categories_field` est à `true`
 - [ ] Créer une `Organisation`
   - [ ] Nom
   - [ ] Numéro de téléphone
