@@ -1,0 +1,61 @@
+#  Contexte Orientation 
+
+## Invitation
+### Mail
+
+Bonjour Claire Casubolo,
+Vous êtes bénéficiaire du RSA et à ce titre vous devez vous présenter à un rendez-vous d'orientation afin de démarrer un parcours d'accompagnement.
+
+Pour pouvoir choisir la date et l'horaire de votre rendez-vous, vous pouvez accéder au service RDV-Solidarités en cliquant sur le bouton suivant dans les 3 jours:
+
+[Choisir un créneau]()
+
+Ce rendez-vous est obligatoire.
+
+En cas de problème technique, contactez le 03 84 95 70 70
+
+Le département de la Démo-France-Travail
+
+### SMS
+
+#  Contexte Offre insertion
+
+## Invitation
+### Mail
+
+Bonjour Pierre ROUGE,
+Vous êtes bénéficiaire du RSA et bénéficiez d'un accompagnement en parcours professionnel ou socio-professionel. Pour profiter au mieux de cet accompagnement, nous vous invitons à vous inscrire directement et librement aux ateliers et formations de votre choix.
+
+Pour pouvoir choisir la date et l'horaire de votre rendez-vous, vous pouvez accéder au service RDV-Solidarités en cliquant sur le bouton suivant.
+
+[Choisir un créneau]()
+
+En cas de problème technique, contactez le 01 01 01 01 03
+
+Pour le Président du Conseil départemental et par délégation,
+Fabienne Bouchet, Responsable Plate-forme d'orientation
+
+### SMS
+
+#  Contexte Accompagnement
+
+## Invitation
+### Mail
+
+Bonjour Prune JAUNE,
+Vous êtes bénéficiaire du RSA et à ce titre vous devez vous présenter à un rendez-vous d'accompagnement afin de démarrer un parcours d'accompagnement.
+
+Pour pouvoir choisir la date et l'horaire de votre rendez-vous, vous pouvez accéder au service RDV-Solidarités en cliquant sur le bouton suivant dans les 3 jours:
+
+[Choisir un créneau]()
+
+Ce rendez-vous est obligatoire.
+
+En l’absence d'action de votre part, le versement de votre RSA pourra être suspendu ou son montant réduit.
+
+En cas de problème technique, contactez le 01 01 01 01 03
+
+Pour le Président du Conseil départemental et par délégation,
+Fabienne Bouchet, Responsable Plate-forme d'orientation
+
+Logo département ou organisation
