@@ -17,6 +17,9 @@ En cas de problème technique, contactez le 03 84 95 70 70
 Le département de la Démo-France-Travail
 
 ### SMS
+Madame Claire CASUBOLO,
+Vous etes bénéficiaire du RSA et vous devez vous présenter à un rendez-vous d'orientation. Pour choisir la date et l'horaire du RDV, cliquez sur le lien suivant dans les 3 jours: https://www.rdv-insertion-demo.fr/invitations/redirect?uuid=RBOLZYOA
+Ce rendez-vous est obligatoire. En cas de problème technique, contactez le 04 75 79 69 91.
 
 ## Relance
 ### SMS
@@ -45,6 +48,9 @@ Pour le Président du Conseil départemental et par délégation,
 Fabienne Bouchet, Responsable Plate-forme d'orientation
 
 ### SMS
+Madame Utilisateur TEST,
+Vous etes bénéficiaire du RSA et bénéficiez d'un accompagnement en parcours professionnel ou socio-professionel. Pour profiter au mieux de cet accompagnement, nous vous invitons à vous inscrire directement et librement aux ateliers et formations de votre choix en cliquant sur le lien suivant: https://www.rdv-insertion-demo.fr/invitations/redirect?uuid=M2BLXE75
+En cas de problème technique, contactez le 0101010103.
 
 #  Contexte Accompagnement
 
