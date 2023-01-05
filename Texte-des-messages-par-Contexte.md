@@ -18,6 +18,15 @@ Le département de la Démo-France-Travail
 
 ### SMS
 
+## Relance
+### SMS
+
+Monsieur xx,
+
+Bénéficiaire du RSA, vous avez reçu un premier message il y a 3 jours vous invitant à prendre RDV au créneau de votre choix afin de démarrer un parcours d’accompagnement. Le lien de prise de RDV suivant expire dans (Y-3) jours: Lien
+
+Ce rendez-vous est obligatoire. En cas de problème technique, contactez le xx.
+
 #  Contexte Offre insertion
 
 ## Invitation
@@ -59,3 +68,14 @@ Pour le Président du Conseil départemental et par délégation,
 Fabienne Bouchet, Responsable Plate-forme d'orientation
 
 Logo département ou organisation
+
+### SMS
+
+## Relance
+### SMS
+
+Monsieur xx,
+
+Bénéficiaire du RSA, vous avez reçu un premier message il y a 3 jours vous invitant à prendre RDV au créneau de votre choix afin de démarrer un parcours d’accompagnement. Le lien de prise de RDV suivant expire dans (Y-3) jours: Lien
+
+Ce rendez-vous est obligatoire. En l’absence d’action de votre part, le versement de votre RSA pourra être suspendu. En cas de problème technique, contactez le xx
