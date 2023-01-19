@@ -11,11 +11,11 @@ Exemple dans ce commit :
 https://github.com/betagouv/rdv-insertion/pull/747/commits/11d27dd400e82974e08b087300b175b27d30e3d9
 
 ## Configuration avancée des contextes
-Par défaut, le nouveau contexte va utiliser des vues pour les invitations et les lettres (`regular_invitation.html.erb` et `regular_invitation_reminder.html.erb`) et des méthodes pour les sms (`regular_invitation_content` & `regular_invitation_reminder_content`)*
+Par défaut, le nouveau contexte va utiliser des vues pour les invitations et les lettres (`regular_invitation.html.erb` et `regular_invitation_reminder.html.erb`) et des méthodes pour les sms (`regular_invitation_content` & `regular_invitation_reminder_content`).*
 
 Dans les vues et les méthodes il y a des paramètres modifiables en fonction des contextes que l'on retrouve dans le yml : `applicant_messages.yml`
 Exemple d'ajout d'un nouveau paramètre dans ce yml (`applicant_designation`) dans cette PR :
-https://github.com/betagouv/rdv-insertion/pull/747
+https://github.com/betagouv/rdv-insertion/pull/747 avec ce commit https://github.com/betagouv/rdv-insertion/pull/771/commits/9763fe8611de85c6fed0b4d712edc87e326033b3
 
 On a la possibilité de surcharger le template par défaut pour une catégorie de contexte.
 Prendre exemple sur la catégorie `rsa_insertion_offer` qui utilise des vues dédiées et des méthodes spécifique pour les emails et les lettres (`invitation_for_rsa_insertion_offer.html.erb`) et pour les sms (`content_for_rsa_insertion_offer`).
