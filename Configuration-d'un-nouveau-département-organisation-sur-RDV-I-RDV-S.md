@@ -16,7 +16,7 @@ Welcome to the rdv-insertion wiki!
   - [ ] subscriptions: ["rdv", "user", "user_profile", "organisation", "motif", "lieu", "agent", "agent_role", "referent_assignation"]
   - [ ] target_url: "https://www.rdv-insertion.fr/rdv_solidarites_webhooks"
   - [ ] secret: équivaut au `RDV_SOLIDARITES_SECRET` sur scalingo ; variable en fonction de l'environnement concerné
-  - Si l'organisation a déjà des agents, motifs ou lieux configurés, on peut appeler la méthode `WebhookEndpoint#trigger_for_all_subscribed_resources` une fois l'orga créée sur RDV-I pour synchroniser toutes les ressources existantes
+  - [ ] Si l'organisation a déjà des agents, motifs ou lieux de configurés, on peut appeler la méthode `WebhookEndpoint#trigger_for_all_subscribed_resources` une fois l'orga créée sur RDV-I pour synchroniser toutes les ressources existantes
 
 ## Côté RDV-I
 - [ ] Créer un `Department`
