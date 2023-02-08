@@ -1,4 +1,4 @@
-###  **_Lien permettant de voir toutes nos communications_** : 
+###  **_Liens permettant de voir toutes nos communications_** : 
 - mails d'invitations pour toutes les catégories [ici](https://www.rdv-insertion-demo.fr/rails/mailers/invitation) (avec les mails de rappel quand il y en a) 
 - mails de notifications envoyés (lorsqu'il s'agit d'un motif convocatoire) pour chaque catégorie [ici](https://www.rdv-insertion-demo.fr/rails/mailers/notification).
 
