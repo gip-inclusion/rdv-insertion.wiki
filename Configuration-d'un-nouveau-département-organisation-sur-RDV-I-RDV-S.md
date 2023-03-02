@@ -7,10 +7,10 @@ Welcome to the rdv-insertion wiki!
 - [ ] Créer ou vérifier l'existence d'un `Territory` sur RDVS - équivalent d'un département
   - [ ] Nom
   - [ ] Numéro
-  - [ ] Vérifier que `enable_motif_categories_field` est à `true`
 - [ ] Créer une `Organisation`
   - [ ] Nom
   - [ ] Numéro de téléphone
+  - [ ] Mail
   - [ ] La lier au `Territory`correspondant
 - [ ] Créer un `WebhookEndpoint` pour l'organisation
   - [ ] subscriptions: ["rdv", "user", "user_profile", "organisation", "motif", "lieu", "agent", "agent_role", "referent_assignation"]
