@@ -27,7 +27,7 @@ Welcome to the rdv-insertion wiki!
 - [ ] Ajouter le logo et la carte du département. Les logos et carte du département peuvent être retrouvées sur Wikipédia. Les logos des organisations sont optionnels et nous sont envoyés par l'organisation le cas échéant.
 Ils doivent être placés dans les dossiers `javascript/images/logos` et `javascript/images/maps` respectivement, et leur nom correspond au nom du département (ou de l'orga si c'est le logo d'une orga) en minuscule et les espaces remplacés par des `-` (équivalent de la méthode `parameterize` de `ActiveSupport`).
 
-Le format privilégié est le png puis le jpg  (le svg n'est plus privilégié depuis qu'on intègre le logo dans les email.
+Le format pour le logo privilégié est le png puis le jpg  (le svg n'est plus privilégié depuis qu'on intègre le logo dans les email, mais il reste privilégie pour les cartes).
 Des logos personnalisés par organisation peuvent également être ajoutés. Dans ce cas-là, ils seront prioritaires sur le logo du département dans les invitations. Le nom du fichier doit correspondre au nom de l'organisation parameterizé pour que le fichier soit détecté. Les bizdevs crée des PRs en général pour ajouter un logo
 
 - [ ] Lier l'organisation RDVI à l'orga RDVS précédemment. Cette manipulation peut être fait depuis l'interface RDVI si l'agent est superadmin sur RDVI et admin de territoire sur le territoire en question via le bouton suivant: 
