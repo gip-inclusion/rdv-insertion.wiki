@@ -7,10 +7,12 @@ Welcome to the rdv-insertion wiki!
 - [ ] Créer ou vérifier l'existence d'un `Territory` sur RDVS - équivalent d'un département
   - [ ] Nom
   - [ ] Numéro
+  - [ ] l'option `enable_affiliation_number_field` (qui permet de voir le numéro d'allocataire sur RDVS) setté à `true`
 - [ ] Créer une `Organisation`
   - [ ] Nom
   - [ ] Numéro de téléphone
   - [ ] Mail
+  - [ ] Verticale égale à `rdv_insertion`
   - [ ] La lier au `Territory` correspondant
 - [ ] Créer un `AgentTerritorialRole` et un `AgentRole` avec des droits d'admin pour la personne en charge de l'embarquement du département (et optionnellement pour le développeur qui prend en charge la création du territoire)
 
