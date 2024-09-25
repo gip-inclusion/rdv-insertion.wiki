@@ -1,7 +1,7 @@
 * Le 28 août 2023, on a déployé la fonctionnalité qui permettait de récupérer des usagers créés sur rdvsp: https://github.com/gip-inclusion/rdv-insertion/pull/1301
 * Le 28 septembre 2023, on déploie l'ajout du lien entre agents et rdvs côté rdvi: https://github.com/gip-inclusion/rdv-insertion/pull/1405
 * Le 29 septembre 2023, suite à cet ajout, on envoie des webhooks pour tous les rdvs concernés par rdvi (orga rdvi + catégorie de motif lié)=> cela a fait qu'il y a beaucoup d'usagers qui n'étaient pas présents sur rdvi qui ont été importés 
-* Le 3 octobre 2023, on se rend compte que cet ajout a créé des incohérences sur l'UI pour nos utilisateurs: ils ne comprennent pas pourquoi ces usagers apparaissent en haut de liste avec une date de création récente (à l'époque les usagers étaient triés par date de création et celle-ci apparaissait sur la page index) alors que ce sont des usagers anciens sur rdvsp
+* Le 3 octobre 2023, on se rend compte que cet ajout a créé des incohérences sur l'UI pour nos utilisateurs: ils ne comprennent pas pourquoi ces usagers apparaissent en haut de liste avec une date de création récente (à l'époque les usagers étaient triés par date de création et celle-ci apparaissait sur la page index) alors que ce sont des usagers anciens sur rdvsp. Discussion associée: https://mattermost.incubateur.net/betagouv/pl/w54nafszcj8xxjgchz6y58uqfh
 * Le 3 octobre 2023, on décide de modifier alors les dates de création et de rdv de tous les usagers et rdvs importés le 29 septembre 2023 en les remplaçant par leur date de création sur rdvsp 
 
 => **cela a créé des incohérences !**
