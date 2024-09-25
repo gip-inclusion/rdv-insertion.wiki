@@ -8,7 +8,7 @@
 
 Notamment: 
 
-* Des usagers sont taggés comme étant créés via `rd_solidarites_webhook` alors que leur date de création est antérieure à la fonctionnalité de rapatriement de ces usagers (28 août 2023)
+* Des usagers sont taggés comme étant créés via `rdv_solidarites_webhook` alors que leur date de création est antérieure à la fonctionnalité de rapatriement de ces usagers (28 août 2023)
 * Certains usagers ont des dates de création antérieure au début de rdv-insertion 😬 
 
 Deux solutions s'offrent alors à nous: 
