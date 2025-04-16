@@ -27,5 +27,5 @@ Pour tous les jobs qui sont en retry:
 
 ## Pendant le sprint
 
-- Le dev de vigie prend les tickets 1->3 sur le sprint. Pour les tickets > 3 il faut que ce soit pas urgent
+- Le dev de vigie ne prend que des tickets 1->3 sur le sprint. Pour les tickets > 3 il faut que ce ne soit pas urgent
 - Il faut garder un pool de tickets que le dev pourra prendre si la vigie est calme
