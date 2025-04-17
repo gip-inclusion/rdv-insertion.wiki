@@ -9,7 +9,7 @@ Pour chaque issue reportée sur le channel `startup-rdv-insertion-sentry` :
 
 ### Mails
 
-- Jette un coup d'oeil les mails
+- Jette un coup d'oeil sur les mails
 - Répondre aux mails tech, puis dire sur le channnel rgpd qu'une réponse a été envoyée à tel mail
 
 ### Sidekiq
