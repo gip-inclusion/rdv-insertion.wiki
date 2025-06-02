@@ -24,6 +24,10 @@ Pour tous les jobs qui sont en retry:
 - Répondre aux questions du reste de l'équipe: question sur des bugs ou sur le fonctionnement de l'appli
 - Répondre aux demandes de configurations
 
+### RDV-SP
+
+- Jeter un coup d'oeil sur les PR mergés et reporter à l'équipe les features intéressantes où celles qui peuvent nous impacter
+
 
 ## Pendant le sprint
 
