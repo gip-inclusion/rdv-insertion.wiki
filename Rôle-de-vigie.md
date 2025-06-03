@@ -26,7 +26,7 @@ Pour tous les jobs qui sont en retry:
 
 ### RDV-SP
 
-- Jeter un coup d'oeil sur les PR mergés et reporter à l'équipe les features intéressantes où celles qui peuvent nous impacter
+- Jeter un coup d'oeil sur les PR mergés et reporter à l'équipe les features intéressantes où celles qui peuvent nous impacter. Il n'est pas demandé de faire ça tous les jours mais au moins une fois par semaine.
 
 
 ## Pendant le sprint
